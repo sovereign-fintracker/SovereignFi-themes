@@ -1,0 +1,299 @@
+{
+ "format": 1,
+ "themes": [
+  {
+   "id": "baoli",
+   "name": "Baoli",
+   "tagline": "An old stepwell. Water is your money: it rises when you save and shows more steps as you spend.",
+   "kind": "live",
+   "version": 1,
+   "format": 1,
+   "file": "packs/baoli-1.zip",
+   "bytes": 616916,
+   "sha256": "deec38e8f586a0508ca13592c984b701905bf4f1730a2401092378557f6726d0",
+   "preview": "previews/baoli.webp",
+   "previewLow": "previews/baoli-low.webp",
+   "dark": false,
+   "palette": [
+    "#D9A566",
+    "#FFF8EC",
+    "#12B3AE",
+    "#0E6F6D",
+    "#3B2412"
+   ]
+  },
+  {
+   "id": "bahaar",
+   "name": "Bahaar",
+   "tagline": "One tree. Saving makes it bloom. Spending lets petals fall, and the ground under it turns pink.",
+   "kind": "live",
+   "version": 1,
+   "format": 1,
+   "file": "packs/bahaar-1.zip",
+   "bytes": 1197118,
+   "sha256": "b6809731c388dda52baf2da0961175d089f2fb7a4c7c9b5f92c62a988076b16d",
+   "preview": "previews/bahaar.webp",
+   "previewLow": "previews/bahaar-low.webp",
+   "dark": false,
+   "palette": [
+    "#F6E3DF",
+    "#FFFFFF",
+    "#F987AE",
+    "#D8396F",
+    "#4A1B2C"
+   ]
+  },
+  {
+   "id": "haveli",
+   "name": "Haveli",
+   "tagline": "Eighteen windows at dusk. They light up one by one as you save, and go to sleep as you spend.",
+   "kind": "live",
+   "version": 1,
+   "format": 1,
+   "file": "packs/haveli-1.zip",
+   "bytes": 476780,
+   "sha256": "0117ed2c19a2752d57c99f7b8b612cfdb9fda733ba095c1da2f7d248172861dd",
+   "preview": "previews/haveli.webp",
+   "previewLow": "previews/haveli-low.webp",
+   "dark": true,
+   "palette": [
+    "#16234F",
+    "#34488C",
+    "#C56F57",
+    "#FFB74E",
+    "#FFF1DC"
+   ]
+  },
+  {
+   "id": "suraj",
+   "name": "Suraj",
+   "tagline": "Night to full day. A goal starts in the dark and ends in bright daylight.",
+   "kind": "live",
+   "version": 1,
+   "format": 1,
+   "file": "packs/suraj-1.zip",
+   "bytes": 229811,
+   "sha256": "289b00aa95f311f9c170a759d784d91acbb9128e69d1d5d7a78366376daa1f15",
+   "preview": "previews/suraj.webp",
+   "previewLow": "previews/suraj-low.webp",
+   "dark": false,
+   "palette": [
+    "#0B1436",
+    "#94557F",
+    "#FFB45E",
+    "#4FA0D8",
+    "#FFFFFF"
+   ]
+  },
+  {
+   "id": "gubbara",
+   "name": "Gubbara",
+   "tagline": "A balloon that climbs as you save: meadow, clouds, then stars. As you spend it floats back down to the grass.",
+   "kind": "live",
+   "version": 1,
+   "format": 1,
+   "file": "packs/gubbara-1.zip",
+   "bytes": 145735,
+   "sha256": "8b6c46b5ab7ae27665920540b401ecd65e88f6fc3613cb8d934f2e0714be786e",
+   "preview": "previews/gubbara.webp",
+   "previewLow": "previews/gubbara-low.webp",
+   "dark": false,
+   "palette": [
+    "#0C1538",
+    "#2272BC",
+    "#A9D6EE",
+    "#E8432E",
+    "#7DB851"
+   ]
+  },
+  {
+   "id": "kamra",
+   "name": "Kamra",
+   "tagline": "An empty room. Every tenth of your goal brings one more thing in. On Home the light moves from noon to a cosy evening.",
+   "kind": "live",
+   "version": 1,
+   "format": 1,
+   "file": "packs/kamra-1.zip",
+   "bytes": 549786,
+   "sha256": "da712ccc918c2cd80469deb5be5f9e6225aaf86d44228b89a15e5551b9d46dd8",
+   "preview": "previews/kamra.webp",
+   "previewLow": "previews/kamra-low.webp",
+   "dark": false,
+   "palette": [
+    "#DCE6DD",
+    "#8FB3A3",
+    "#C99762",
+    "#D9593B",
+    "#F0B63B"
+   ]
+  },
+  {
+   "id": "glass-jar",
+   "name": "Glass Jar",
+   "tagline": "A real jar of coins. Save and it fills to the lid. Spend and you see the glass again.",
+   "kind": "live",
+   "version": 1,
+   "format": 1,
+   "file": "packs/glass-jar-1.zip",
+   "bytes": 422024,
+   "sha256": "0ad501016dbd2fc744abf8f35c5bf1d677ef1dec6416dd8e9568358a014c2c29",
+   "preview": "previews/glass-jar.webp",
+   "previewLow": "previews/glass-jar-low.webp",
+   "dark": false,
+   "palette": [
+    "#C9D8C2",
+    "#FFFFFF",
+    "#2F6B4F",
+    "#E7B44C",
+    "#1C2B22"
+   ]
+  },
+  {
+   "id": "resin-week",
+   "name": "Resin Week",
+   "tagline": "Seven blocks of resin with light behind them. They rise one after another as you save. When little is left, the last ones turn red.",
+   "kind": "live",
+   "version": 1,
+   "format": 1,
+   "file": "packs/resin-week-1.zip",
+   "bytes": 675151,
+   "sha256": "f19ff05b2dbc697022eda4a6c738fea526b085b4c8cfe42d6a755251c54679f8",
+   "preview": "previews/resin-week.webp",
+   "previewLow": "previews/resin-week-low.webp",
+   "dark": false,
+   "palette": [
+    "#FFFFFF",
+    "#FFF4DC",
+    "#FFC93C",
+    "#F4503F",
+    "#2B1206"
+   ]
+  },
+  {
+   "id": "nilgiri",
+   "name": "Nilgiri",
+   "tagline": "Blue hills. The air is clear when you are doing well, and mist rolls in as the money goes.",
+   "kind": "live",
+   "version": 1,
+   "format": 1,
+   "file": "packs/nilgiri-1.zip",
+   "bytes": 260314,
+   "sha256": "372fc37ba1b69c1233f2963a1dbe01695149a8dfd4a2e4f697fa3db04bf2217b",
+   "preview": "previews/nilgiri.webp",
+   "previewLow": "previews/nilgiri-low.webp",
+   "dark": false,
+   "palette": [
+    "#DDE8E7",
+    "#FFFFFF",
+    "#7FA3A3",
+    "#1D3436",
+    "#F3E3C6"
+   ]
+  },
+  {
+   "id": "dune",
+   "name": "Dune",
+   "tagline": "Pale sand. The sun is high while there is money, sinks as you spend, and the stars come out at zero.",
+   "kind": "live",
+   "version": 1,
+   "format": 1,
+   "file": "packs/dune-1.zip",
+   "bytes": 183061,
+   "sha256": "f615ea77c33c856992846b07605ef4ceff59b38a0d0abc5e07250c913d9e5e0c",
+   "preview": "previews/dune.webp",
+   "previewLow": "previews/dune-low.webp",
+   "dark": false,
+   "palette": [
+    "#CBD5E6",
+    "#FFFFFF",
+    "#EFE6E1",
+    "#8E99B5",
+    "#26304A"
+   ]
+  },
+  {
+   "id": "lamp",
+   "name": "Lamp",
+   "tagline": "A lamp that glows warmer and wider the more you have, and dims as you spend.",
+   "kind": "live",
+   "version": 1,
+   "format": 1,
+   "file": "packs/lamp-1.zip",
+   "bytes": 455771,
+   "sha256": "03e0f3e311ae0b1a8be3bb2b21d883f0ddb51a59d3e3d847676d1d897058bbae",
+   "preview": "previews/lamp.webp",
+   "previewLow": "previews/lamp-low.webp",
+   "dark": true,
+   "palette": [
+    "#1E1A16",
+    "#4A4034",
+    "#F2B872",
+    "#F7EBDC",
+    "#A8998A"
+   ]
+  },
+  {
+   "id": "patang",
+   "name": "Patang",
+   "tagline": "A kite on its string. Save and it climbs. Spend and it comes down towards you.",
+   "kind": "live",
+   "version": 1,
+   "format": 1,
+   "file": "packs/patang-1.zip",
+   "bytes": 74439,
+   "sha256": "fdc8d870cc2c5627190fb2e26871eac8355db5314ef50b36340df3cb94edeb43",
+   "preview": "previews/patang.webp",
+   "previewLow": "previews/patang-low.webp",
+   "dark": false,
+   "palette": [
+    "#93C6EA",
+    "#F5F9F9",
+    "#E93F27",
+    "#48657F",
+    "#0F2E4D"
+   ]
+  },
+  {
+   "id": "seedhi",
+   "name": "Seedhi",
+   "tagline": "A staircase in the sun. The ball climbs as you save and rolls back down as you spend.",
+   "kind": "live",
+   "version": 1,
+   "format": 1,
+   "file": "packs/seedhi-1.zip",
+   "bytes": 62509,
+   "sha256": "eae79e225332b4190db8c50ea1c34adf52e2935598c281060130c245f2b5a72e",
+   "preview": "previews/seedhi.webp",
+   "previewLow": "previews/seedhi-low.webp",
+   "dark": false,
+   "palette": [
+    "#E08E75",
+    "#F9DCD0",
+    "#C9705D",
+    "#FFF6EF",
+    "#3D0D10"
+   ]
+  },
+  {
+   "id": "kolam",
+   "name": "Kolam",
+   "tagline": "A kolam in rice flour. It grows from the middle as you save, and closes with four dots of turmeric when the goal is reached.",
+   "kind": "live",
+   "version": 1,
+   "format": 1,
+   "file": "packs/kolam-1.zip",
+   "bytes": 687306,
+   "sha256": "c9de85821242d564e1c3e8ddc9d29b69f87696e03de159e941d53c89338f113f",
+   "preview": "previews/kolam.webp",
+   "previewLow": "previews/kolam-low.webp",
+   "dark": true,
+   "palette": [
+    "#7E2A1F",
+    "#A64A35",
+    "#FFF4E4",
+    "#E9B9A3",
+    "#3C100B"
+   ]
+  }
+ ]
+}
