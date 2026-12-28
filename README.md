@@ -8,3 +8,7 @@ Downloadable themes for the SovereignFi app. The app reads `catalog.json`, shows
 - `licenses/`: the font licences (SIL Open Font License 1.1). Most fonts are cut down to the Latin letters and the rupee sign.
 
 The pictures are made for SovereignFi. All rights reserved.
+
+## Item icons
+
+`icons/catalog.json` lists small pictures for transactions. Credits and trademark notes are in `licenses/icons.md`.
